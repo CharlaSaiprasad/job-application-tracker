@@ -50,10 +50,8 @@ The React app will open in your browser at `http://localhost:3000`.
 - `PUT /api/applications/:id` — Update an existing application
 - `DELETE /api/applications/:id` — Delete an application
 
-## Screenshots
-
 ### Dashboard Overview
-[screenshots/dashboard-overview.png]
+<img src="screenshots/dashboard-overview.png" alt="Dashboard Overview" width="100%" />
 
 ### Status Filter View
-[screenshots/status-filter-view.png]
+<img src="screenshots/status-filter-view.png" alt="Status Filter View" width="100%" />
