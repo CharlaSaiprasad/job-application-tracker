@@ -49,3 +49,11 @@ The React app will open in your browser at `http://localhost:3000`.
 - `POST /api/applications` — Add a new job application
 - `PUT /api/applications/:id` — Update an existing application
 - `DELETE /api/applications/:id` — Delete an application
+
+## Screenshots
+
+### Dashboard Overview
+[screenshots/dashboard-overview.png]
+
+### Status Filter View
+[screenshots/status-filter-view.png]
