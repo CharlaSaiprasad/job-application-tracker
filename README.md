@@ -1,5 +1,7 @@
 # Job Application & Interview Tracker
 
+ Live Demo: https://charlasaiprasad.github.io/job-application-tracker/
+
 A full-stack CRUD web application built with **React JS**, **Node.js (Express)**, and **SQLite (SQL)** to track job applications, interview stages, and application statistics.
 
 ## Tech Stack
